@@ -10,7 +10,7 @@ Obviously, swap yourdomain.com for the domain you are using.
 * Review the settings there. It will inherit the default settings from the Waterfall Theme and add extra settings at the bottom.
 
 ### Extra Options
-The following extra settings can be changed in the customizer for single reviews:
+The following extra settings can be changed in the Customizer for Single Reviews:
 * Show extra media, ratings and prices near your title.
 * Add a review summary, advantages, disadvantages, review ratings, prices, properties, criteria at the beginning or end of the content
 * Modify related reviews
