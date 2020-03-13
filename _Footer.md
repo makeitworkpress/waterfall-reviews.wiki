@@ -1,0 +1,1 @@
+The Waterfall WordPress Reviews Plugin was developed by Michiel Tramper from [Make it WorkPress](https://makeitwork.press/wordpress-plugins/waterfall-reviews)
