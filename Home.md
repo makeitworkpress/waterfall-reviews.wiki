@@ -15,4 +15,4 @@ Waterfall Reviews will add several setting screens and a custom post type called
 * The plugin has some [filters and hooks](https://github.com/makeitworkpress/waterfall-reviews/wiki/Hooks-and-Filters) in case you might want to modify code as a developer.
 
 ## About
-Waterfall Reviews is written by [Michiel Tramper](https://michieltramper.com) and maintained by [Make it WorkPress](https://makeitwork.press)
+Waterfall Reviews is maintained by [Make it WorkPress](https://makeitwork.press)
